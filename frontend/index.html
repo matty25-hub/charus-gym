@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charus Gym - Transform Your Body, Transform Your Life</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>CHARUS GYM</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#classes" class="nav-link">Classes</a></li>
+                <li class="nav-item"><a href="#calculator" class="nav-link">Calorie Calculator</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="#" class="nav-link login-btn" id="loginBtn">Login</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>TRANSFORM YOUR <span class="highlight">BODY</span></h1>
+            <p>Join Charus Gym and start your fitness journey today. Professional trainers, state-of-the-art equipment, and a supportive community.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" id="joinNowBtn">Join Now</button>
+                <button class="btn-secondary">Free Trial</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Gym Hero">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Why Choose Charus Gym?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Modern Equipment</h3>
+                    <p>State-of-the-art fitness equipment from leading brands</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Expert Trainers</h3>
+                    <p>Certified professional trainers with years of experience</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Flexible Hours</h3>
+                    <p>Open 24/7 to fit your busy schedule</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Community</h3>
+                    <p>Supportive community to keep you motivated</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Personal Training">
+                    <div class="service-content">
+                        <h3>Personal Training</h3>
+                        <p>One-on-one training sessions with expert coaches</p>
+                        <span class="price">$99/month</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1549060279-7e168fce7090?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Group Classes">
+                    <div class="service-content">
+                        <h3>Group Classes</h3>
+                        <p>Yoga, Zumba, CrossFit and more group sessions</p>
+                        <span class="price">$49/month</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Nutrition Planning">
+                    <div class="service-content">
+                        <h3>Nutrition Planning</h3>
+                        <p>Customized diet plans for your fitness goals</p>
+                        <span class="price">$79/month</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calorie Calculator Section -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <h2 class="section-title">Calorie Calculator</h2>
+            <div class="calculator-container">
+                <div class="calculator-form">
+                    <h3>Calculate Your Daily Calorie Needs</h3>
+                    <form id="calorieForm">
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="weight">Weight (kg)</label>
+                            <input type="number" id="weight" name="weight" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="height">Height (cm)</label>
+                            <input type="number" id="height" name="height" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">Select Gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="activity">Activity Level</label>
+                            <select id="activity" name="activityLevel" required>
+                                <option value="sedentary">Sedentary (little or no exercise)</option>
+                                <option value="light">Light (exercise 1-3 times/week)</option>
+                                <option value="moderate" selected>Moderate (exercise 3-5 times/week)</option>
+                                <option value="active">Active (exercise 6-7 times/week)</option>
+                                <option value="veryActive">Very Active (hard exercise daily)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary">Calculate</button>
+                    </form>
+                </div>
+                <div class="calculator-results">
+                    <h3>Your Results</h3>
+                    <div id="results" class="results">
+                        <div class="result-item">
+                            <span class="result-label">BMI:</span>
+                            <span class="result-value" id="bmiResult">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">BMR:</span>
+                            <span class="result-value" id="bmrResult">-</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Daily Calories:</span>
+                            <span class="result-value" id="caloriesResult">-</span>
+                        </div>
+                    </div>
+                    <div class="bmi-chart">
+                        <h4>BMI Categories:</h4>
+                        <ul>
+                            <li>Underweight: &lt; 18.5</li>
+                            <li>Normal weight: 18.5 - 24.9</li>
+                            <li>Overweight: 25 - 29.9</li>
+                            <li>Obesity: ≥ 30</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Fitness Street, Gym City</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@charusgym.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Opening Hours</h3>
+                            <p>Monday - Sunday: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CHARUS GYM</h3>
+                    <p>Transforming lives through fitness since 2010. Join our community and achieve your fitness goals.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#calculator">Calculator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Charus Gym. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Member Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <input type="email" placeholder="Email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="showRegister">Register here</a></p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Create Account</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" id="registerName" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" id="registerEmail" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" id="registerPassword" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" placeholder="Age" id="registerAge">
+                </div>
+                <div class="form-group">
+                    <input type="number" placeholder="Weight (kg)" id="registerWeight">
+                </div>
+                <div class="form-group">
+                    <input type="number" placeholder="Height (cm)" id="registerHeight">
+                </div>
+                <div class="form-group">
+                    <select id="registerGender">
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Register</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
